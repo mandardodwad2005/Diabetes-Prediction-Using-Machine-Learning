@@ -25,7 +25,7 @@ The goal of this project is to build an accurate machine learning model that can
 
 ## 📂 Dataset Information
 
-The dataset contains approximately **100,000 patient records** with demographic, lifestyle, and medical information.
+The dataset contains approximately **100,000 synthetic records** with demographic, lifestyle, and medical information.
 
 ### Features include:
 
@@ -120,7 +120,7 @@ The following models were trained and evaluated:
 | Logistic Regression | 83.98% |
 | K-Nearest Neighbors | 80.85% |
 | Decision Tree | 86.23% |
-| **Random Forest** | **92.02%** ✅ |
+| **Random Forest** | **91.97%** ✅ |
 
 The **Random Forest Classifier** achieved the highest accuracy and provided the best overall performance among all the tested models.
 
@@ -133,7 +133,6 @@ The most important features influencing diabetes prediction were:
 - HbA1c
 - Postprandial Glucose
 - Fasting Glucose
-- Diabetes Risk Score
 - BMI
 - Physical Activity
 - Triglycerides
