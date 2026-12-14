@@ -193,7 +193,10 @@ Diabetes-Prediction-Using-Machine-Learning/
 - Real-time Diabetes Prediction Web Application
 
 ---
+## Disclaimer
 
+This project is developed for educational purposes using synthetic health and lifestyle data. It is not a clinically validated system and must not be used for medical diagnosis or treatment decisions.
+---
 ## 👨‍💻 Author
 
 **Mandar Dodwad**
