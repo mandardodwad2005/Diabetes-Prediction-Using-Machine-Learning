@@ -181,9 +181,20 @@ Diabetes-Prediction-Using-Machine-Learning/
 ├── README.md
 └── requirements.txt
 ```
+## 🎯 Conclusion
 
+This project demonstrates the application of machine learning techniques for diabetes prediction using synthetic health and lifestyle data. Different classification algorithms, including Logistic Regression, Decision Tree, K-Nearest Neighbors (KNN), and Random Forest, were implemented and evaluated to compare their performance.
+
+Among the tested models, the Random Forest classifier achieved the highest accuracy of **91.96%** on the test dataset. The project provided practical experience in data preprocessing, exploratory data analysis, feature selection, model training, and performance evaluation.
+
+Overall, this project helped demonstrate how machine learning can be explored for healthcare-related prediction tasks while highlighting the importance of responsible data usage and model evaluation.
 ---
 
+## ⚠️ Disclaimer
+
+This project is developed for educational purposes using synthetic health and lifestyle data. It is not a clinically validated system and must not be used for medical diagnosis or treatment decisions.
+
+---
 ## 🌟 Future Improvements
 
 - Hyperparameter Tuning
@@ -191,11 +202,6 @@ Diabetes-Prediction-Using-Machine-Learning/
 - XGBoost & LightGBM Models
 - Model Deployment using Streamlit or Flask
 - Real-time Diabetes Prediction Web Application
-
----
-## ⚠️ Disclaimer
-
-This project is developed for educational purposes using synthetic health and lifestyle data. It is not a clinically validated system and must not be used for medical diagnosis or treatment decisions.
 
 ---
 ## 👨‍💻 Author
