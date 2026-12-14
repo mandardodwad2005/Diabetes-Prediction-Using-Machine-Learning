@@ -159,7 +159,7 @@ pip install -r requirements.txt
 Open:
 
 ```
-Diabetes_prediction.ipynb
+Diabetes_Prediction_Using_Machine_Learning.ipynb
 ```
 
 and execute all cells.
