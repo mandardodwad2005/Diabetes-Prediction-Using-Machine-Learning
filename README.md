@@ -72,7 +72,6 @@ The following analyses were performed:
 - Distribution Plots
 - Correlation Analysis
 - Feature Encoding
-- Feature Engineering
 
 ---
 
@@ -117,10 +116,10 @@ The following models were trained and evaluated:
 
 | Model | Accuracy |
 |--------|---------:|
-| Logistic Regression | 83.98% |
-| K-Nearest Neighbors | 80.85% |
-| Decision Tree | 86.23% |
-| **Random Forest** | **91.97%** ✅ |
+| Logistic Regression | 86.08% |
+| K-Nearest Neighbors | 77.81% |
+| Decision Tree | 86.00% |
+| **Random Forest** | **91.96%** ✅ |
 
 The **Random Forest Classifier** achieved the highest accuracy and provided the best overall performance among all the tested models.
 
@@ -178,10 +177,9 @@ Diabetes-Prediction-Using-Machine-Learning/
 │   ├── Feature_importance.png
 │   └── Confusion_matrix.png
 │
-├── Diabetes_prediction.ipynb
-├── requirements.txt
-├── Project_Diabetes Prediction Using Machine Learning.pdf
-└── README.md
+├── Diabetes_Prediction_Using_Machine_Learning.ipynb
+├── README.md
+└── requirements.txt
 ```
 
 ---
