@@ -211,7 +211,7 @@ This project is developed for educational purposes using synthetic health and li
 
 Electronics & Computer Engineering Student
 
-Interested in **Java, Backend Development, Machine Learning, and Software Development.**
+Interested in **Python, Java, Backend Development, Machine Learning, and Software Development.**
 
 ---
 
